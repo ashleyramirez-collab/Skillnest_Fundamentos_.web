@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+</head>
+<body>
+    <h1>Crear una cuenta en Discord</h1>
+    <div>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre"><br><br>
+    </div>
+    <div>
+        <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido"><br><br>
+    </div>
+
+    <div>
+        <label for="clave">Contraseña:</label>
+        <input type="password" id="clave" name="clave"><br><br>
+    </div>
+
+    <div>
+        <label for="clave_confirmacion">Confirmar Contraseña:</label>
+        <input type="password" id="clave_confirmacion" name="clave_confirmacion"><br><br>
+    </div>
+
+    <div>
+        <label for="fecha_nacimiento">Fecha de nacimiento:</label>
+        <input type="date" id="fecha_nacimiento" name="fecha_nacimiento"><br><br>
+    </div>
+
+    <div>
+        <label>Género:</label>
+        <label class="inline-group"><input type="radio" name="genero" value="m"> Masculino</label>
+        <label class="inline-group"><input type="radio" name="genero" value="f"> Femenino</label>
+        <label class="inline-group"><input type="radio" name="genero" value="P"> Prefierono decirlo</label>
+    </div>
+
+    <div>
+
+        <label for="biografia">Descripción sobre ti:</label><br><br>
+        <textarea id="biografia" name="biografia" rows="4"></textarea>
+
+    </div>
+    <div>
+        <label for="Intereses">Selecciona tus intereses:</label>
+        <select id="Intereses" name="Intereses">
+            <option value="Musica">Musica</option>
+            <option value="Peliculas">Peliculas</option>
+            <option value="Deportes">Deportes</option>
+            <option value="Tecnologia">Tecnologia</option>
+        </select>
+    </div>
+
+    <div>
+        <label class="inline-group">
+            <input type="checkbox" name="terminos" required> Al registrarte, aceptas los <a
+                href="https://discord.com/terms" target="_blank">términos y condiciones</a> de Discord.
+        </label>
+    </div>
+
+    <div>
+        <input type="submit" value="Registrarse"><br><br>
+    </div>
